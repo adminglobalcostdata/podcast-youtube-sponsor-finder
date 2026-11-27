@@ -1,0 +1,556 @@
+[
+  {
+    "input": "https://feeds.megaphone.fm/hubermanlab",
+    "show": "Huberman Lab",
+    "platform": "podcast",
+    "source": "https://feeds.megaphone.fm/hubermanlab",
+    "episodes_scanned": 30,
+    "period_from": "2026-08-17",
+    "period_to": "2026-11-26",
+    "episodes_with_sponsors": 30,
+    "sponsor_reads_per_episode": 3.83,
+    "sponsors_count": 13,
+    "sponsors": [
+      {
+        "brand": "AG1",
+        "category": "nutrition",
+        "episodes": 30,
+        "share_of_episodes_percent": 100,
+        "first_seen": "2026-08-17",
+        "last_seen": "2026-11-26",
+        "links": [
+          "https://drinkag1.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
+          "date": "2026-11-26",
+          "url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss"
+        }
+      },
+      {
+        "brand": "Eight Sleep",
+        "category": "sleep tech",
+        "episodes": 17,
+        "share_of_episodes_percent": 56.7,
+        "first_seen": "2026-08-24",
+        "last_seen": "2026-11-19",
+        "links": [
+          "https://eightsleep.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping",
+          "date": "2026-11-19",
+          "url": "https://www.hubermanlab.com/episode/essentials-nicotines-effects-on-the-brain-and-body-and-how-to-quit-smoking-or-vaping"
+        }
+      },
+      {
+        "brand": "LMNT",
+        "category": "hydration",
+        "episodes": 15,
+        "share_of_episodes_percent": 50,
+        "first_seen": "2026-08-17",
+        "last_seen": "2026-11-26",
+        "links": [
+          "https://drinklmnt.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
+          "date": "2026-11-26",
+          "url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss"
+        }
+      },
+      {
+        "brand": "Function",
+        "category": "health products",
+        "episodes": 12,
+        "share_of_episodes_percent": 40,
+        "first_seen": "2026-08-17",
+        "last_seen": "2026-11-23",
+        "links": [
+          "https://functionhealth.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+          "date": "2026-11-23",
+          "url": "https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle"
+        }
+      },
+      {
+        "brand": "David",
+        "category": "nutrition",
+        "episodes": 7,
+        "share_of_episodes_percent": 23.3,
+        "first_seen": "2026-08-24",
+        "last_seen": "2026-11-02",
+        "links": [
+          "https://davidprotein.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Access the Sublime & Live Your Best Life | Robert Greene",
+          "date": "2026-11-02",
+          "url": "https://www.hubermanlab.com/episode/access-the-sublime-and-live-your-best-life-robert-greene"
+        }
+      },
+      {
+        "brand": "Rorra",
+        "category": "health products",
+        "episodes": 6,
+        "share_of_episodes_percent": 20,
+        "first_seen": "2026-08-17",
+        "last_seen": "2026-11-26",
+        "links": [
+          "https://rorra.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
+          "date": "2026-11-26",
+          "url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss"
+        }
+      },
+      {
+        "brand": "Our Place",
+        "category": "home products",
+        "episodes": 5,
+        "share_of_episodes_percent": 16.7,
+        "first_seen": "2026-09-14",
+        "last_seen": "2026-11-19",
+        "links": [
+          "https://fromourplace.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping",
+          "date": "2026-11-19",
+          "url": "https://www.hubermanlab.com/episode/essentials-nicotines-effects-on-the-brain-and-body-and-how-to-quit-smoking-or-vaping"
+        }
+      },
+      {
+        "brand": "Helix Sleep",
+        "category": "sleep tech",
+        "episodes": 5,
+        "share_of_episodes_percent": 16.7,
+        "first_seen": "2026-08-17",
+        "last_seen": "2026-11-09",
+        "links": [
+          "https://helixsleep.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
+          "date": "2026-11-09",
+          "url": "https://www.hubermanlab.com/episode/overcome-addictions-and-obsessions-of-all-kinds-anna-lembke"
+        }
+      },
+      {
+        "brand": "BetterHelp",
+        "category": "mental health",
+        "episodes": 5,
+        "share_of_episodes_percent": 16.7,
+        "first_seen": "2026-08-24",
+        "last_seen": "2026-10-15",
+        "links": [
+          "https://betterhelp.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: Neuralink & Technologies to Enhance Human Brains | Dr. Matt MacDougall",
+          "date": "2026-10-15",
+          "url": "https://www.hubermanlab.com/episode/essentials-neuralink-and-technologies-to-enhance-human-brains-matthew-macdougall"
+        }
+      },
+      {
+        "brand": "Joovv",
+        "category": "health devices",
+        "episodes": 4,
+        "share_of_episodes_percent": 13.3,
+        "first_seen": "2026-09-07",
+        "last_seen": "2026-11-23",
+        "links": [
+          "https://joovv.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+          "date": "2026-11-23",
+          "url": "https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle"
+        }
+      },
+      {
+        "brand": "Mateina",
+        "category": "beverages",
+        "episodes": 4,
+        "share_of_episodes_percent": 13.3,
+        "first_seen": "2026-09-28",
+        "last_seen": "2026-11-23",
+        "links": [
+          "https://drinkmateina.com/huberman",
+          "https://drinkmateina.com"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+          "date": "2026-11-23",
+          "url": "https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle"
+        }
+      },
+      {
+        "brand": "Lingo",
+        "category": "education",
+        "episodes": 4,
+        "share_of_episodes_percent": 13.3,
+        "first_seen": "2026-08-31",
+        "last_seen": "2026-11-09",
+        "links": [
+          "https://hellolingo.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
+          "date": "2026-11-09",
+          "url": "https://www.hubermanlab.com/episode/overcome-addictions-and-obsessions-of-all-kinds-anna-lembke"
+        }
+      },
+      {
+        "brand": "ROKA",
+        "category": "eyewear",
+        "episodes": 1,
+        "share_of_episodes_percent": 3.3,
+        "first_seen": "2026-10-08",
+        "last_seen": "2026-10-08",
+        "links": [
+          "https://roka.com/huberman"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "Essentials: Manage Stress & Build Resilience | Dr. Elissa Epel",
+          "date": "2026-10-08",
+          "url": "https://www.hubermanlab.com/episode/essentials-manage-stress-and-build-resilience-elissa-epel"
+        }
+      }
+    ],
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_tokens": 15232,
+    "analyzed_at": "2026-11-26T15:57:55.205Z"
+  },
+  {
+    "input": "The Tim Ferriss Show",
+    "show": "The Tim Ferriss Show",
+    "platform": "podcast",
+    "source": "https://rss.art19.com/tim-ferriss-show",
+    "episodes_scanned": 30,
+    "period_from": "2026-04-23",
+    "period_to": "2026-11-25",
+    "episodes_with_sponsors": 30,
+    "sponsor_reads_per_episode": 2.8,
+    "sponsors_count": 16,
+    "sponsors": [
+      {
+        "brand": "AG1",
+        "category": "nutritional supplement",
+        "episodes": 13,
+        "share_of_episodes_percent": 43.3,
+        "first_seen": "2026-04-29",
+        "last_seen": "2026-11-25",
+        "links": [
+          "DrinkAG1.com/Tim",
+          "https://DrinkAG1.com/Tim"
+        ],
+        "offers": [
+          "25% off when you subscribe, for a limited time"
+        ],
+        "latest_episode": {
+          "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
+          "date": "2026-11-25",
+          "url": null
+        }
+      },
+      {
+        "brand": "Eight Sleep Pod Cover 5",
+        "category": "sleep technology",
+        "episodes": 11,
+        "share_of_episodes_percent": 36.7,
+        "first_seen": "2026-04-23",
+        "last_seen": "2026-11-11",
+        "links": [
+          "EightSleep.com/Tim",
+          "EightSleep.com/tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#889: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More",
+          "date": "2026-11-11",
+          "url": null
+        }
+      },
+      {
+        "brand": "Shopify",
+        "category": "commerce platform",
+        "episodes": 10,
+        "share_of_episodes_percent": 33.3,
+        "first_seen": "2026-04-23",
+        "last_seen": "2026-11-11",
+        "links": [
+          "Shopify.com/tim",
+          "Shopify.com/Tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#889: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More",
+          "date": "2026-11-11",
+          "url": null
+        }
+      },
+      {
+        "brand": "Momentous",
+        "category": "supplements",
+        "episodes": 8,
+        "share_of_episodes_percent": 26.7,
+        "first_seen": "2026-07-07",
+        "last_seen": "2026-11-25",
+        "links": [
+          "LiveMomentous.com/Tim",
+          "https://livemomentous.com/Tim",
+          "https://LiveMomentous.com/Tim"
+        ],
+        "offers": [
+          "up to 35% off your first order with code TIM"
+        ],
+        "latest_episode": {
+          "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
+          "date": "2026-11-25",
+          "url": null
+        }
+      },
+      {
+        "brand": "Incogni",
+        "category": "identity protection",
+        "episodes": 7,
+        "share_of_episodes_percent": 23.3,
+        "first_seen": "2026-05-06",
+        "last_seen": "2026-11-20",
+        "links": [
+          "Incogni.com/Tim",
+          "https://incogni.com/tim"
+        ],
+        "offers": [
+          "use code TIM at checkout and get 60% off an annual plan"
+        ],
+        "latest_episode": {
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "date": "2026-11-20",
+          "url": null
+        }
+      },
+      {
+        "brand": "Helix Sleep",
+        "category": "mattresses",
+        "episodes": 7,
+        "share_of_episodes_percent": 23.3,
+        "first_seen": "2026-04-23",
+        "last_seen": "2026-11-11",
+        "links": [
+          "HelixSleep.com/Tim"
+        ],
+        "offers": [
+          "20% off any purchase",
+          "27% off sitewide"
+        ],
+        "latest_episode": {
+          "title": "#889: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More",
+          "date": "2026-11-11",
+          "url": null
+        }
+      },
+      {
+        "brand": "Wealthfront",
+        "category": "financial services",
+        "episodes": 6,
+        "share_of_episodes_percent": 20,
+        "first_seen": "2026-04-23",
+        "last_seen": "2026-09-10",
+        "links": [
+          "Wealthfront.com/Tim"
+        ],
+        "offers": [
+          "New clients get 3.30% base APY from program banks + additional 0.75% boost for 3 months on your uninvested cash (max $150k balance)"
+        ],
+        "latest_episode": {
+          "title": "#882: How to Teach a 3-Year-Old to Read and Rethinking Education — Tim Coaches Niels Hoven of Mentava",
+          "date": "2026-09-10",
+          "url": null
+        }
+      },
+      {
+        "brand": "ProLon",
+        "category": "fasting diet",
+        "episodes": 5,
+        "share_of_episodes_percent": 16.7,
+        "first_seen": "2026-06-09",
+        "last_seen": "2026-11-25",
+        "links": [
+          "ProLonLife.com/Tim",
+          "https://prolonlife.com/Tim",
+          "ProlonLife.com/Tim"
+        ],
+        "offers": [
+          "15% off sitewide plus a $40 bonus gift"
+        ],
+        "latest_episode": {
+          "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
+          "date": "2026-11-25",
+          "url": null
+        }
+      },
+      {
+        "brand": "Gusto",
+        "category": "payroll HR benefits",
+        "episodes": 4,
+        "share_of_episodes_percent": 13.3,
+        "first_seen": "2026-07-29",
+        "last_seen": "2026-11-20",
+        "links": [
+          "Gusto.com/Tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
+          "date": "2026-11-20",
+          "url": null
+        }
+      },
+      {
+        "brand": "Fin",
+        "category": "AI customer service",
+        "episodes": 3,
+        "share_of_episodes_percent": 10,
+        "first_seen": "2026-09-10",
+        "last_seen": "2026-11-11",
+        "links": [
+          "Fin.Ai/Tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#889: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More",
+          "date": "2026-11-11",
+          "url": null
+        }
+      },
+      {
+        "brand": "Timeline Mitopure",
+        "category": "supplement",
+        "episodes": 2,
+        "share_of_episodes_percent": 6.7,
+        "first_seen": "2026-10-08",
+        "last_seen": "2026-11-25",
+        "links": [
+          "Timeline.com/Tim"
+        ],
+        "offers": [
+          "20% off for a limited time",
+          "30% off for a limited time"
+        ],
+        "latest_episode": {
+          "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
+          "date": "2026-11-25",
+          "url": null
+        }
+      },
+      {
+        "brand": "Our Place",
+        "category": "cookware",
+        "episodes": 2,
+        "share_of_episodes_percent": 6.7,
+        "first_seen": "2026-05-14",
+        "last_seen": "2026-10-20",
+        "links": [
+          "FromOurPlace.com/Tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#887: Q&A with Tim — The 4-Hour Workweek in a World of AI, Rebuilding Personal Agency, The 4-Hour Body After 40, and More",
+          "date": "2026-10-20",
+          "url": null
+        }
+      },
+      {
+        "brand": "Monarch",
+        "category": "finance",
+        "episodes": 2,
+        "share_of_episodes_percent": 6.7,
+        "first_seen": "2026-05-28",
+        "last_seen": "2026-06-09",
+        "links": [
+          "Monarch.com/Tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#869: Max Levchin, PayPal and Affirm — The Path from The Soviet Union to Building Multi-Billion Dollar Companies (Plus: Real-World Socialism vs. Capitalism)",
+          "date": "2026-06-09",
+          "url": null
+        }
+      },
+      {
+        "brand": "Matic",
+        "category": "robot vacuum",
+        "episodes": 2,
+        "share_of_episodes_percent": 6.7,
+        "first_seen": "2026-04-29",
+        "last_seen": "2026-05-14",
+        "links": [
+          "MaticRobots.com/Tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#865: The Most Incredible Transformation I’ve Ever Seen — Jerzy Gregorek on Autism, Cerebral Palsy, Coaching, and the Power of Micro-Progressions",
+          "date": "2026-05-14",
+          "url": null
+        }
+      },
+      {
+        "brand": "The Way",
+        "category": "meditation app",
+        "episodes": 1,
+        "share_of_episodes_percent": 3.3,
+        "first_seen": "2026-11-25",
+        "last_seen": "2026-11-25",
+        "links": [
+          "TheWayApp.com/Tim"
+        ],
+        "offers": [
+          "try it free for 30 days"
+        ],
+        "latest_episode": {
+          "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
+          "date": "2026-11-25",
+          "url": null
+        }
+      },
+      {
+        "brand": "Maui Nui Venison",
+        "category": "food",
+        "episodes": 1,
+        "share_of_episodes_percent": 3.3,
+        "first_seen": "2026-06-25",
+        "last_seen": "2026-06-25",
+        "links": [
+          "https://mauinuivenison.com/tim"
+        ],
+        "offers": [],
+        "latest_episode": {
+          "title": "#871: The “Divine Leaf” with 8,000+ Years of Use — Exploring the Many Benefits of Coca with Dr. Andrew Weil and Wade Davis",
+          "date": "2026-06-25",
+          "url": null
+        }
+      }
+    ],
+    "ai_model": "openai/gpt-4.1-mini",
+    "ai_tokens": 14056,
+    "analyzed_at": "2026-11-26T15:58:13.670Z"
+  }
+]
